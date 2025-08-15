@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "q": "Omvandla 225° till radianer (exakt värde).",
+    "options": [
+      "5π/4",
+      "3π/4",
+      "7π/8",
+      "9π/8"
+    ],
+    "answer": 0,
+    "explain": "225° = 225·π/180 = 5π/4."
+  },
+  {
+    "id": 2,
+    "q": "Lös ekvationen på intervallet [0,2π): sin(x) = 1/2.",
+    "options": [
+      "x = π/6, 5π/6",
+      "x = π/3, 2π/3",
+      "x = π/6, 7π/6",
+      "x = 5π/6, 11π/6"
+    ],
+    "answer": 0,
+    "explain": "Sinus är 1/2 i första och andra kvadranten."
+  },
+  {
+    "id": 3,
+    "q": "Förenkla uttrycket: sin^2(x) + cos^2(x).",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "cos(2x)"
+    ],
+    "answer": 1,
+    "explain": "Identiteten: sin^2(x) + cos^2(x) = 1."
+  },
+  {
+    "id": 4,
+    "q": "Bestäm period och amplitud för y = 3·sin(2x).",
+    "options": [
+      "Period π, amplitud 3",
+      "Period 2π, amplitud 3",
+      "Period π, amplitud 2",
+      "Period 2π, amplitud 6"
+    ],
+    "answer": 0,
+    "explain": "Period 2π/b = π. Amplitud 3."
+  },
+  {
+    "id": 5,
+    "q": "Om tan(x) = 1 och x ∈ (0,π), vad är x?",
+    "options": [
+      "π/4",
+      "π/3",
+      "π/6",
+      "2π/3"
+    ],
+    "answer": 0,
+    "explain": "tan(x)=1 vid x=π/4."
+  },
+  {
+    "id": 6,
+    "q": "Vilket är derivatan av y = sin(x)?",
+    "options": [
+      "cos(x)",
+      "-cos(x)",
+      "sin(x)",
+      "-sin(x)"
+    ],
+    "answer": 0,
+    "explain": "d/dx sin(x)=cos(x)."
+  },
+  {
+    "id": 7,
+    "q": "Vilket är derivatan av y = cos(x)?",
+    "options": [
+      "sin(x)",
+      "-sin(x)",
+      "cos(x)",
+      "-cos(x)"
+    ],
+    "answer": 1,
+    "explain": "d/dx cos(x)=-sin(x)."
+  },
+  {
+    "id": 8,
+    "q": "Lös ekvationen: 2cos(x) = 1 på [0,2π).",
+    "options": [
+      "x = π/3, 5π/3",
+      "x = π/2",
+      "x = 0, 2π",
+      "x = ±π/3"
+    ],
+    "answer": 0,
+    "explain": "cos(x)=1/2 ⇒ x=π/3, 5π/3."
+  },
+  {
+    "id": 9,
+    "q": "Om y = 2·sin(x-π/3). Vad är fasförskjutningen?",
+    "options": [
+      "π/3 åt höger",
+      "π/3 åt vänster",
+      "2 åt höger",
+      "2 åt vänster"
+    ],
+    "answer": 0,
+    "explain": "sin(x-φ) flyttas φ åt höger."
+  },
+  {
+    "id": 10,
+    "q": "Förenkla: sin(2x).",
+    "options": [
+      "2sin(x)cos(x)",
+      "sin^2(x)-cos^2(x)",
+      "1-2sin^2(x)",
+      "2cos^2(x)-1"
+    ],
+    "answer": 0,
+    "explain": "Dubbelvinkel."
+  },
+  {
+    "id": 11,
+    "q": "Förenkla: cos(2x).",
+    "options": [
+      "2sin(x)cos(x)",
+      "sin^2(x)-cos^2(x)",
+      "1-2sin^2(x)",
+      "Alla tre formler är korrekta"
+    ],
+    "answer": 3,
+    "explain": "Tre ekvivalenta former."
+  },
+  {
+    "id": 12,
+    "q": "Vilket värde har arctan(√3)? (Huvudvärde)",
+    "options": [
+      "π/6",
+      "π/3",
+      "π/2",
+      "2π/3"
+    ],
+    "answer": 1,
+    "explain": "tan(π/3)=√3."
+  }
+]

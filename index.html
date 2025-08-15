@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TrigTävling – Värd</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="host">
+  <div class="bg"></div>
+  <header>
+    <h1>🔺 TrigTävling – Värd</h1>
+    <div class="controls">
+      <button id="musicBtn">🎵 Musik: av</button>
+      <button id="toggleFull">⛶ Helskärm</button>
+    </div>
+  </header>
+
+  <main id="hostMain">
+    <section class="card">
+      <h2>1) Förbered spel</h2>
+      <div class="row">
+        <label>Tidsgräns per fråga (sek): <input id="timePerQ" type="number" min="5" max="120" value="25" /></label>
+        <label>Antal frågor: <input id="numQs" type="number" min="1" max="50" value="10" /></label>
+        <button id="createGameBtn" class="primary">Skapa lobby</button>
+      </div>
+    </section>
+
+    <section class="card" id="lobby" hidden>
+      <h2>2) Lobby</h2>
+      <p class="pinLine">Spel-PIN: <span id="gamePin">–</span></p>
+      <p>Elever ansluter via <code>player.html</code> och anger PIN + namn.</p>
+      <div id="playerList" class="pillList"></div>
+      <div class="row">
+        <button id="startGameBtn" class="primary">Starta spelet ▶</button>
+        <button id="resetBtn">Avsluta/Ominitiera</button>
+      </div>
+    </section>
+
+    <section class="card" id="questionCard" hidden>
+      <div class="qHeader">
+        <div id="qCounter">Fråga 1 / 10</div>
+        <div id="timerBar"><div id="timerFill"></div></div>
+      </div>
+      <h2 id="questionText">Frågetext…</h2>
+      <div id="options" class="grid4"></div>
+      <div class="row">
+        <button id="showResultsBtn" class="accent" disabled>Visa resultat</button>
+        <button id="nextQBtn" class="primary" disabled>Nästa fråga ▶</button>
+      </div>
+    </section>
+
+    <section class="card" id="resultsCard" hidden>
+      <h2>Resultat</h2>
+      <div id="answerStats"></div>
+      <div id="leaderboard"></div>
+      <div class="row">
+        <button id="nextFromResultsBtn" class="primary">Nästa ▶</button>
+      </div>
+    </section>
+
+    <section class="card" id="finalCard" hidden>
+      <h2>🏆 Slutlig ställning</h2>
+      <ol id="finalBoard"></ol>
+      <button id="newGameBtn">Nytt spel</button>
+      <canvas id="confetti"></canvas>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.13.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.13.1/firebase-database-compat.js"></script>
+  <script type="module" src="audio.js"></script>
+  <script type="module" src="util.js"></script>
+  <script type="module" src="host.js"></script>
+</body>
+</html>

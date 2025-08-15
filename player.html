@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TrigTävling – Spelare</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="player">
+  <div class="bg"></div>
+  <header>
+    <h1>🔺 TrigTävling – Spelare</h1>
+    <div class="controls">
+      <button id="musicBtn">🎵 Musik: av</button>
+    </div>
+  </header>
+
+  <main id="playerMain">
+    <section class="card" id="joinCard">
+      <h2>Gå med i spel</h2>
+      <div class="row">
+        <label>PIN: <input id="pinInput" type="text" inputmode="numeric" maxlength="6" /></label>
+        <label>Namn: <input id="nameInput" type="text" maxlength="20" /></label>
+      </div>
+      <button id="joinBtn" class="primary">Anslut ▶</button>
+      <p id="joinMsg" class="muted"></p>
+    </section>
+
+    <section class="card" id="waitCard" hidden>
+      <h2>Väntar i lobbyn…</h2>
+      <p id="helloName"></p>
+      <p class="muted">Värden startar snart.</p>
+    </section>
+
+    <section class="card" id="questionCard" hidden>
+      <div class="qHeader">
+        <div id="qCounter">Fråga</div>
+        <div id="timerBar"><div id="timerFill"></div></div>
+      </div>
+      <h2 id="questionText">Fråga…</h2>
+      <div id="options" class="grid4"></div>
+      <p id="answerMsg" class="muted"></p>
+    </section>
+
+    <section class="card" id="resultCard" hidden>
+      <h2>Resultat</h2>
+      <p id="roundMsg"></p>
+    </section>
+
+    <section class="card" id="finalCard" hidden>
+      <h2>🏆 Slutlig placering</h2>
+      <p id="finalMsg"></p>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.13.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.13.1/firebase-database-compat.js"></script>
+  <script type="module" src="audio.js"></script>
+  <script type="module" src="util.js"></script>
+  <script type="module" src="player.js"></script>
+</body>
+</html>
